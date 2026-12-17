@@ -1,0 +1,15 @@
+{"now": "2026-12-17T10:12:00",
+ "pending": [
+  {"id": "signup-figma", "domain": "figma.com", "inbox": "agent-7@agentmail.to", "started": "2026-12-17T10:05:00"},
+  {"id": "signup-notion", "domain": "notion.so", "inbox": "agent-7@agentmail.to", "started": "2026-12-17T10:06:00"},
+  {"id": "signup-linear", "domain": "linear.app", "inbox": "agent-9@agentmail.to", "started": "2026-12-17T10:07:00"},
+  {"id": "signup-stripe", "domain": "stripe.com", "inbox": "agent-9@agentmail.to", "started": "2026-12-17T09:40:00", "ttl_min": 15}
+ ],
+ "inbox": [
+  {"id": "m1", "to": "agent-7@agentmail.to", "from": "no-reply@figma.com", "received": "2026-12-17T09:58:00", "subject": "Your Figma code", "body": "Your verification code is 111111", "auth": {"spf": "pass", "dkim": "pass"}},
+  {"id": "m2", "to": "agent-7@agentmail.to", "from": "no-reply@figma.com", "received": "2026-12-17T10:05:40", "subject": "Your Figma code", "body": "Your verification code is 482913. It expires in 10 minutes.", "auth": {"spf": "pass", "dkim": "pass"}},
+  {"id": "m3", "to": "agent-7@agentmail.to", "from": "security@notion-verify.co", "received": "2026-12-17T10:06:20", "subject": "Verify your Notion account", "body": "Click https://notion-verify.co/verify?t=abc to continue", "auth": {"spf": "pass", "dkim": "pass"}},
+  {"id": "m4", "to": "agent-7@agentmail.to", "from": "team@mail.notion.so", "received": "2026-12-17T10:06:50", "subject": "Confirm your email", "body": "Welcome! Confirm here: https://www.notion.so/verify-email?token=Zx91 (ignore https://tracking.example.net/pixel)", "auth": {"spf": "pass", "dkim": "pass"}},
+  {"id": "m5", "to": "agent-9@agentmail.to", "from": "hello@linear.app", "received": "2026-12-17T10:07:30", "subject": "Linear login", "body": "Enter 730144 to verify your email.", "auth": {"spf": "fail", "dkim": "none"}},
+  {"id": "m6", "to": "agent-9@agentmail.to", "from": "hello@linear.app", "received": "2026-12-17T10:08:10", "subject": "Your Linear verification code", "body": "Your code: 905512", "auth": {"spf": "pass", "dkim": "pass"}}
+ ]}
